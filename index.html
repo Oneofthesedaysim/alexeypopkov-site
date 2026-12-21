@@ -12,7 +12,7 @@
 @font-face{font-family:"Inter Tight";font-weight:100 900;src:url(fonts/InterTight.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Inter;font-weight:400;src:url(fonts/Inter-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Geist Mono";font-weight:500;src:url(fonts/GeistMono-500.woff2) format("woff2");font-display:swap}
-:root{--px:max(var(--mx),calc((100vw - 1440px)/2));--paper:#F1F1EF;--ink:#191919;--ink3:#787774;--rule:#CFCDC8;--red:#D6001C;--mx:clamp(20px,4vw,64px)}
+:root{--px:max(var(--mx),calc((100vw - 1440px)/2));--paper:#F1F1EF;--ink:#191919;--ink3:#6B6A66;--rule:#CFCDC8;--red:#D6001C;--mx:clamp(20px,4vw,64px)}
 *{box-sizing:border-box;margin:0}
 html,body{background:var(--paper);color:var(--ink)}
 body{min-height:100svh;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
@@ -94,7 +94,7 @@ h1 .role{grid-column:7/13;grid-row:1;position:relative;top:calc(-.5459*var(--F) 
 @media(max-width:900px){.pt{width:160px;margin-bottom:calc(var(--u)*3)}.cta{margin-top:0}}
 .how p{text-wrap:pretty}
 /* typography hierarchy: 3 families, 6 levels */
-:root{--mute:#7d7d79}
+:root{--mute:#6B6A66}
 /* 3. section titles */
 .lab{font:500 20px/1.2 "Inter Tight",sans-serif;letter-spacing:-.01em;text-transform:none;color:var(--ink)}
 /* 6. service labels */
@@ -121,7 +121,7 @@ h1{--f:28px}
 .brands{grid-column:4/13;list-style:none;padding:0;display:grid;grid-auto-flow:column;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(var(--r3),auto);column-gap:24px;font:450 20px/1.6 "Inter Tight",sans-serif;letter-spacing:.01em;color:var(--ink)}
 .brands li{white-space:nowrap}
 @media(max-width:900px){.brands{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(var(--r2),auto)}}
-.ib{grid-column:4/13}.ib .sub{display:block;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7d7d79;margin:0 0 calc(var(--u)*2)}.ib .sub+ul{margin-bottom:calc(var(--u)*5)}.ib .brands{grid-column:auto}
+.ib{grid-column:4/13}.ib .sub{display:block;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B6A66;margin:0 0 calc(var(--u)*2)}.ib .sub+ul{margin-bottom:calc(var(--u)*5)}.ib .brands{grid-column:auto}
 /* type system (type-system.md): levels as variables */
 :root{--t-result:400 56px/1 "Inter Tight",sans-serif;--t-scale:400 40px/1 "Inter Tight",sans-serif;--t-section:500 28px/1.15 "Inter Tight",sans-serif;--t-lead:400 28px/1.2 "Inter Tight",sans-serif;--t-body:450 20px/1.3 "Inter Tight",sans-serif;--t-caption:400 14px/1.4 "Inter",sans-serif;--t-label:500 11px/1 "Geist Mono",monospace}
 .lab{font:var(--t-section);letter-spacing:-.015em}
@@ -142,15 +142,15 @@ a{color:inherit;text-decoration:none}.ct a{transition:color .2s ease}
 .ct a:focus-visible{outline:none;color:var(--red)}.ct a:active{color:var(--red)}
 .scale .cap{white-space:normal;min-height:2.8em;text-wrap:pretty;padding-right:12px}
 @media(max-width:900px){h1{display:flex;flex-direction:column;align-items:flex-start}h1 .role{order:3;margin:18px 0 0;top:0;font:var(--t-lead)}}
-.ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:calc(var(--u)*3) 0 calc(var(--u)*5);margin-top:calc(var(--u)*14);font:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:#7d7d79}
+.ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:calc(var(--u)*3) 0 calc(var(--u)*5);margin-top:calc(var(--u)*14);font:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:#6B6A66}
 @media(max-width:900px){.ft{margin-top:calc(var(--u)*9);flex-direction:column;gap:8px}}
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 #contact{scroll-margin-top:24px}
 .pos .go{color:inherit;text-decoration:none;transition:color .2s ease}
 @media(hover:hover){.pos .go:hover{color:var(--red)}}
 .pos .go:focus-visible,.pos .go:active{outline:none;color:var(--red)}
-.pos .lng{display:flex;gap:8px;align-items:center}.pos .lng[hidden]{display:flex}.pos .lng .sep{color:#7d7d79}
-.pos .lng .on{color:var(--ink)}.pos .lng a{color:#7d7d79;text-decoration:none;transition:color .2s ease}
+.pos .lng{display:flex;gap:8px;align-items:center}.pos .lng[hidden]{display:flex}.pos .lng .sep{color:#6B6A66}
+.pos .lng .on{color:var(--ink)}.pos .lng a{color:#6B6A66;text-decoration:none;transition:color .2s ease}
 @media(hover:hover){.pos .lng a:hover{color:var(--red)}}.pos .lng a:focus-visible,.pos .lng a:active{outline:none;color:var(--red)}
 .pos .rt{gap:32px}
 .pos a.dom{text-decoration:none;transition:color .2s ease}@media(hover:hover){.pos a.dom:hover{color:var(--red)}}.pos a.dom:focus-visible,.pos a.dom:active{outline:none;color:var(--red)}
@@ -211,11 +211,11 @@ html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-be
 @media(min-width:1080px) and (max-width:1259.98px){.how>div:nth-child(3) p{min-height:calc(7lh)}}
 @media(min-width:1260px) and (max-width:1459.98px){.how>div:nth-child(3) p{min-height:calc(6lh)}}
 @media(min-width:1460px){.how>div:nth-child(3) p{min-height:calc(5lh)}}
-@media(max-width:369.98px){.cta{min-height:calc(9lh)}}
-@media(min-width:370px) and (max-width:414.98px){.cta{min-height:calc(8lh)}}
-@media(min-width:415px) and (max-width:494.98px){.cta{min-height:calc(7lh)}}
-@media(min-width:495px) and (max-width:519.98px){.cta{min-height:calc(6lh)}}
-@media(min-width:520px) and (max-width:900.98px){.cta{min-height:calc(5lh)}}
+@media(max-width:369.98px){.cta{min-height:calc(10lh)}}
+@media(min-width:370px) and (max-width:414.98px){.cta{min-height:calc(9lh)}}
+@media(min-width:415px) and (max-width:494.98px){.cta{min-height:calc(8lh)}}
+@media(min-width:495px) and (max-width:519.98px){.cta{min-height:calc(7lh)}}
+@media(min-width:520px) and (max-width:900.98px){.cta{min-height:calc(6lh)}}
 @media(min-width:901px) and (max-width:1014.98px){.cta{min-height:calc(7lh)}}
 @media(min-width:1015px) and (max-width:1239.98px){.cta{min-height:calc(6lh)}}
 @media(min-width:1240px) and (max-width:1409.98px){.cta{min-height:calc(7lh)}}
@@ -230,22 +230,23 @@ html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-be
 @media(max-width:389.98px){.res>.rw:nth-child(8) .cap{min-height:calc(3lh + 12px)}}
 @media(min-width:390px) and (max-width:674.98px){.res>.rw:nth-child(8) .cap{min-height:calc(2lh + 12px)}}
 @media(min-width:675px){.res>.rw:nth-child(8) .cap{min-height:calc(1lh + 12px)}}
-@media(max-width:374.98px){.rec>div:nth-child(1) .q{min-height:calc(15lh)}}
-@media(min-width:375px) and (max-width:389.98px){.rec>div:nth-child(1) .q{min-height:calc(14lh)}}
-@media(min-width:390px) and (max-width:434.98px){.rec>div:nth-child(1) .q{min-height:calc(13lh)}}
-@media(min-width:435px) and (max-width:449.98px){.rec>div:nth-child(1) .q{min-height:calc(12lh)}}
-@media(min-width:450px) and (max-width:489.98px){.rec>div:nth-child(1) .q{min-height:calc(11lh)}}
-@media(min-width:490px) and (max-width:524.98px){.rec>div:nth-child(1) .q{min-height:calc(10lh)}}
-@media(min-width:525px) and (max-width:609.98px){.rec>div:nth-child(1) .q{min-height:calc(9lh)}}
-@media(min-width:610px) and (max-width:679.98px){.rec>div:nth-child(1) .q{min-height:calc(8lh)}}
-@media(min-width:680px) and (max-width:809.98px){.rec>div:nth-child(1) .q{min-height:calc(7lh)}}
-@media(min-width:810px) and (max-width:900.98px){.rec>div:nth-child(1) .q{min-height:calc(6lh)}}
-@media(min-width:901px) and (max-width:909.98px){.rec>div:nth-child(1) .q{min-height:calc(12lh)}}
-@media(min-width:910px) and (max-width:1004.98px){.rec>div:nth-child(1) .q{min-height:calc(11lh)}}
-@media(min-width:1005px) and (max-width:1069.98px){.rec>div:nth-child(1) .q{min-height:calc(10lh)}}
-@media(min-width:1070px) and (max-width:1239.98px){.rec>div:nth-child(1) .q{min-height:calc(9lh)}}
-@media(min-width:1240px) and (max-width:1379.98px){.rec>div:nth-child(1) .q{min-height:calc(8lh)}}
-@media(min-width:1380px){.rec>div:nth-child(1) .q{min-height:calc(7lh)}}
+@media(max-width:374.98px){.rec>div:nth-child(1) .q{min-height:calc(16lh)}}
+@media(min-width:375px) and (max-width:389.98px){.rec>div:nth-child(1) .q{min-height:calc(15lh)}}
+@media(min-width:390px) and (max-width:414.98px){.rec>div:nth-child(1) .q{min-height:calc(14lh)}}
+@media(min-width:415px) and (max-width:434.98px){.rec>div:nth-child(1) .q{min-height:calc(13lh)}}
+@media(min-width:435px) and (max-width:469.98px){.rec>div:nth-child(1) .q{min-height:calc(12lh)}}
+@media(min-width:470px) and (max-width:509.98px){.rec>div:nth-child(1) .q{min-height:calc(11lh)}}
+@media(min-width:510px) and (max-width:554.98px){.rec>div:nth-child(1) .q{min-height:calc(10lh)}}
+@media(min-width:555px) and (max-width:629.98px){.rec>div:nth-child(1) .q{min-height:calc(9lh)}}
+@media(min-width:630px) and (max-width:704.98px){.rec>div:nth-child(1) .q{min-height:calc(8lh)}}
+@media(min-width:705px) and (max-width:819.98px){.rec>div:nth-child(1) .q{min-height:calc(7lh)}}
+@media(min-width:820px) and (max-width:900.98px){.rec>div:nth-child(1) .q{min-height:calc(6lh)}}
+@media(min-width:901px) and (max-width:954.98px){.rec>div:nth-child(1) .q{min-height:calc(12lh)}}
+@media(min-width:955px) and (max-width:1044.98px){.rec>div:nth-child(1) .q{min-height:calc(11lh)}}
+@media(min-width:1045px) and (max-width:1129.98px){.rec>div:nth-child(1) .q{min-height:calc(10lh)}}
+@media(min-width:1130px) and (max-width:1279.98px){.rec>div:nth-child(1) .q{min-height:calc(9lh)}}
+@media(min-width:1280px) and (max-width:1429.98px){.rec>div:nth-child(1) .q{min-height:calc(8lh)}}
+@media(min-width:1430px){.rec>div:nth-child(1) .q{min-height:calc(7lh)}}
 @media(max-width:374.98px){.rec>div:nth-child(2) .q{min-height:calc(16lh)}}
 @media(min-width:375px) and (max-width:384.98px){.rec>div:nth-child(2) .q{min-height:calc(15lh)}}
 @media(min-width:385px) and (max-width:429.98px){.rec>div:nth-child(2) .q{min-height:calc(14lh)}}
@@ -277,14 +278,18 @@ html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-be
 @media(min-width:1130px) and (max-width:1249.98px){.rec>div:nth-child(3) .q{min-height:calc(7lh)}}
 @media(min-width:1250px) and (max-width:1439.98px){.rec>div:nth-child(3) .q{min-height:calc(6lh)}}
 @media(min-width:1440px){.rec>div:nth-child(3) .q{min-height:calc(5lh)}}
-@media(min-width:0px){.rec-more{min-height:calc(1lh)}}
+
 h1{--f:20px}h1 .role{font:500 20px/1 "Inter Tight",sans-serif;letter-spacing:-.01em;color:var(--ink)}@media(min-width:901px){h1 .role{margin-left:clamp(24px,2.2vw,36px)}}@media(max-width:900px){h1 .role{font:500 20px/1.2 "Inter Tight",sans-serif}}
 @view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
-.rec{grid-column:4/13}.rec>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;border-top:1px solid var(--rule);padding:calc(var(--u)*3) 0 calc(var(--u)*4)}.rec .who{grid-column:1}.rec .nm{font:500 20px/1.3 "Inter Tight",sans-serif;letter-spacing:.01em}.rec .cr{font:400 14px/1.4 Inter,sans-serif;letter-spacing:.015em;color:var(--ink3);margin-top:calc(var(--u)*1)}.rec .q{grid-column:2/4;font:450 20px/1.3 "Inter Tight",sans-serif;letter-spacing:.01em;text-wrap:pretty}.rec-more{grid-column:4/13;margin-top:calc(var(--u)*2);font:400 14px/1.4 Inter,sans-serif;letter-spacing:.015em}.rec-more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}@media(max-width:900px){.rec>div{grid-template-columns:1fr;row-gap:calc(var(--u)*2)}.rec .who,.rec .q{grid-column:1}}
+.rec{grid-column:4/13}.rec>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;border-top:1px solid var(--rule);padding:calc(var(--u)*3) 0 calc(var(--u)*4)}.rec .who{grid-column:1}.rec .nm{font:500 20px/1.3 "Inter Tight",sans-serif;letter-spacing:0}.rec .cr{font:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:calc(var(--u)*1)}.rec .q{grid-column:2/4;font:450 20px/1.3 "Inter Tight",sans-serif;letter-spacing:.01em;text-wrap:pretty}@media(max-width:900px){.rec>div{grid-template-columns:1fr;row-gap:calc(var(--u)*2)}.rec .who,.rec .q{grid-column:1}}
+@media(hover:none){.ct a,.pos .go,.pos .lng a{color:var(--red)}}
+.cue{--cue-n:infinite;position:absolute;top:0;right:calc(var(--px) + 4px);width:1px;height:120px;pointer-events:none;z-index:5;opacity:1;transition:opacity .6s ease}.cue.gone{opacity:0}.cue i{position:absolute;left:0;top:0;width:1px;height:100%;background:var(--ink);animation:cueGrow 13.4s linear 2s var(--cue-n) both}.cue i::after{content:"";position:absolute;left:-4px;bottom:-.6px;width:9px;height:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath d='M.7 .7 4.5 4.5 8.3 .7' fill='none' stroke='%23191919' stroke-width='1.25' stroke-linejoin='miter'/%3E%3C/svg%3E") no-repeat}@keyframes cueGrow{0%{height:40%;opacity:1;animation-timing-function:cubic-bezier(.45,0,.25,1)}59.7%{height:100%;opacity:1;animation-timing-function:ease-in-out}77.6%,92.5%{height:100%;opacity:0}92.6%{height:40%;opacity:0;animation-timing-function:ease-in-out}100%{height:40%;opacity:1}}@media(prefers-reduced-motion:reduce){.cue i{animation:none;height:100%}}
+.cta{position:relative}.cta::before{content:"";position:absolute;left:-24px;top:calc((1.3em - 12px)/2);width:12px;height:12px;background:var(--red)}@media(max-width:900px){.cta::before{position:static;display:block;margin-bottom:12px}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.33,1,.68,1),transform .9s cubic-bezier(.33,1,.68,1)}.rv.in{opacity:1;transform:none}.ct a.rv{transition:color .2s ease,opacity .9s cubic-bezier(.33,1,.68,1),transform .9s cubic-bezier(.33,1,.68,1)}
 /*tracking table (type-system.md 5)*/h1{letter-spacing:-.03em}h1 .role{letter-spacing:0}.credo,.lab{letter-spacing:-.01em}.rw .num,.scale .num{letter-spacing:-.02em}.rw .cap,.scale .cap{letter-spacing:.015em}.how p,.ct a,.cta{letter-spacing:.01em}.brands{letter-spacing:.02em}
 </style><link rel="icon" href="/favicon.ico?v=3" sizes="any"><link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml"><link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <script>(function(){try{var l=localStorage.getItem("lang");if(!l){l=/^ru\b/i.test(navigator.language||"")?"ru":"en"}if(l==="ru"&&!location.search){location.replace("/ru/")}}catch(x){}})()</script><script defer src="https://cloud.umami.is/script.js" data-website-id="d879dfbc-d433-439b-9960-69f860520cb7"></script><script>addEventListener("load",function(){var c=document.getElementById("contact");if(!c||!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){o.disconnect();if(window.umami)umami.track("contact-view")}},{threshold:.5});o.observe(c)})</script></head><body><main class="page">
-<div class="pos mono"><a class="dom" href="/"><i></i>alexeypopkov.com</a><span class="rt"><a class="go" href="#contact" data-umami-event="contact-jump">Contact <span aria-hidden="true">↓</span></a><span class="lng"><span class="on" aria-current="true" lang="en">EN</span><span class="sep" aria-hidden="true">·</span><a href="/ru/" hreflang="ru" lang="ru" aria-label="Русская версия" data-lang="ru">RU</a></span></span></div>
+<div class="pos mono"><a class="dom" href="/"><i></i>alexeypopkov.com</a><span class="rt"><a class="go" href="#contact" data-umami-event="contact-jump">Contact</a><span class="lng"><span class="on" aria-current="true" lang="en">EN</span><span class="sep" aria-hidden="true">·</span><a href="/ru/" hreflang="ru" lang="ru" aria-label="Русская версия" data-lang="ru">RU</a></span></span></div>
 <h1><span class="n1">Alexey</span> <span class="role">Global CMO</span><span class="n2">Popkov</span></h1>
 <p class="credo">Across industries, I build marketing systems that measurably grow revenue, grounded in reliable data, a strong team and sound decisions.</p>
 
@@ -295,8 +300,10 @@ h1{--f:20px}h1 .role{font:500 20px/1 "Inter Tight",sans-serif;letter-spacing:-.0
 <div class="sec"><div class="lab">Industries</div><ul class="brands ind" style="--r3:3;--r2:4"><li class="c3 c2">Fintech</li><li>E-commerce</li><li>Logistics</li><li class="c3">HR</li><li class="c2">Venture building</li><li>Oil and gas</li><li class="c3">Energy</li><li>HoReCa</li></ul></div>
 <div class="sec"><div class="lab">Brands</div><ul class="brands" style="--r3:8;--r2:11"><li class="c3 c2">ABB</li><li>Avito</li><li>Bacardi</li><li>Baker Hughes</li><li>Caterpillar</li><li>CDEK</li><li>DHL</li><li>General Electric</li><li class="c3">Hitachi</li><li>Leroy Merlin</li><li>Magnit</li><li class="c2">MWM</li><li>Ozon</li><li>P&amp;G</li><li>Pay Digital</li><li>Rolls-Royce</li><li class="c3">Samsung</li><li>Siemens</li><li>Wildberries</li><li>X5</li><li>Xsolla</li><li>Yandex</li></ul></div>
 <div class="sec"><div class="lab">Approach</div><div class="how"><div><b>Strategy</b><p>I start with an analysis of channels, unit economics and the P&amp;L, then use the findings to build a marketing plan with revenue, profit and ROMI targets.</p></div><div><b>Team</b><p>I build a team from scratch or strengthen the existing one, in-house specialists and external partners, and give every role clear KPIs. Marketing works hand in hand with sales and product.</p></div><div><b>Reporting</b><p>Leadership gets regular plan-versus-actual reports on CAC, LTV, retention and ROMI that show how marketing drives revenue and profit.</p></div></div></div></div></div>
-<div class="sec"><div class="lab">Recommendations</div><div class="rec"><div><div class="who"><p class="nm">Dmitry Gostev</p><p class="cr">CEO, Pay Digital</p></div><p class="q">“I also appreciated Alexey’s willingness to challenge assumptions and share his expertise. He brought ideas to the table, backed them with data, and was not afraid to speak up when he saw an opportunity to improve. I would recommend Alexey to any company looking for an experienced marketing professional who can combine strategic perspective, analytical thinking, and a hands-on approach to generating revenue.”</p></div><div><div class="who"><p class="nm">Ivan Klevtsov</p><p class="cr">Managing Partner, Eurasia Group</p></div><p class="q">“Alexey has built a well-organized marketing team and processes that will keep driving the business forward. His contribution to the company’s strategy, the marketing management system he put in place and the higher professional bar he set for the whole team have delivered tangible results. On behalf of Eurasia Group, I thank Alexey for our work together, his focus on results and his ability to build out business processes.”</p></div><div><div class="who"><p class="nm">Sultan Zhurkabayev</p><p class="cr">Founder, AdWise &amp; Truck-Marketing</p></div><p class="q">“I had the privilege of working with Alexey during his time as CMO at Eurasia Group, collaborating on several projects we ran together in India. What stood out immediately was his ability to build and streamline marketing processes in a very smooth manner. Alexey is one of the most results-driven marketers I’ve worked with in my career.”</p></div></div><p class="rec-more"><a target="_blank" href="https://www.linkedin.com/in/alexey-popkov-904157b2/details/recommendations/" rel="noopener" data-umami-event="recs-linkedin">All recommendations on LinkedIn</a></p></div>
-<div class="sec" id="contact"><div class="lab">Contact</div><figure class="pt"><img src="portrait.jpg?v=2" width="1200" height="1200" alt="Alexey Popkov, Global CMO" loading="lazy"></figure><p class="cta">Open to CMO roles, project work and consulting on marketing strategy, building marketing teams and performance reviews. Happy to discuss your goals. The fastest way to reach me is email or Telegram.</p><div class="ct"><a href="mailto:hello@alexeypopkov.com" data-umami-event="contact-email"><span>Email</span>hello@alexeypopkov.com</a><a target="_blank" href="https://www.linkedin.com/in/alexey-popkov-904157b2/" rel="me noopener" data-umami-event="contact-linkedin"><span>LinkedIn</span>Alexey Popkov ↗</a><a target="_blank" href="https://t.me/pop_kov" rel="me noopener" data-umami-event="contact-telegram"><span>Telegram</span>@pop_kov</a></div></div>
+<div class="sec"><div class="lab">Recommendations</div><div class="rec"><div><div class="who"><p class="nm">Dmitry Gostev</p><p class="cr">CEO, Pay Digital</p></div><p class="q">“I also appreciated Alexey’s willingness to challenge assumptions and share his expertise. He brought ideas to the table, backed them with data, and was not afraid to speak up when he saw an opportunity to improve. I would recommend Alexey to any company looking for an experienced marketing professional who can combine strategic perspective, analytical thinking, and a hands-on approach to generating revenue.”</p></div><div><div class="who"><p class="nm">Ivan Klevtsov</p><p class="cr">Managing Partner, Eurasia Group</p></div><p class="q">“Alexey has built a well-organized marketing team and processes that will keep driving the business forward. His contribution to the company’s strategy, the marketing management system he put in place and the higher professional bar he set for the whole team have delivered tangible results. On behalf of Eurasia Group, I thank Alexey for our work together, his focus on results and his ability to build out business processes.”</p></div><div><div class="who"><p class="nm">Sultan Zhurkabayev</p><p class="cr">Founder, AdWise &amp; Truck-Marketing</p></div><p class="q">“I had the privilege of working with Alexey during his time as CMO at Eurasia Group, collaborating on several projects we ran together in India. What stood out immediately was his ability to build and streamline marketing processes in a very smooth manner. Alexey is one of the most results-driven marketers I’ve worked with in my career.”</p></div></div></div>
+<div class="sec" id="contact"><div class="lab">Contact</div><figure class="pt"><img src="portrait.jpg?v=2" width="1200" height="1200" alt="Alexey Popkov, Global CMO" loading="lazy"></figure><p class="cta">Open to CMO roles, project work and consulting on marketing strategy, building marketing teams and performance reviews. Happy to discuss your goals. The fastest way to reach me is email or Telegram.</p><div class="ct"><a href="mailto:hello@alexeypopkov.com" data-umami-event="contact-email"><span>Email</span>hello@alexeypopkov.com</a><a target="_blank" href="https://t.me/pop_kov" rel="me noopener" data-umami-event="contact-telegram"><span>Telegram</span>@pop_kov</a><a target="_blank" href="https://www.linkedin.com/in/alexey-popkov-904157b2/" rel="me noopener" data-umami-event="contact-linkedin"><span>LinkedIn</span>Alexey Popkov ↗</a></div></div>
+<div class="cue" aria-hidden="true"><i></i></div><script>(function(){var c=document.querySelector(".cue"),r=document.querySelector(".res"),n=document.querySelector("h1 .n2"),m=document.querySelector("h1 .n1");function u(){if(!r)return;var t=r.getBoundingClientRect().top;c.classList.toggle("gone",t<innerHeight*.62||document.documentElement.scrollHeight<=innerHeight+80);var b=n.getBoundingClientRect(),F=parseFloat(getComputedStyle(n).fontSize),y=b.bottom+scrollY-F*.1,p=document.createElement("i");p.style.cssText="display:inline-block;width:0;height:0";m.appendChild(p);var bl=p.getBoundingClientRect().bottom+scrollY;m.removeChild(p);var t0=bl-F*(document.documentElement.lang=="ru"?.727:.546);c.style.height=Math.max(60,y-t0)+"px";c.style.top=Math.round(t0)+"px";c.style.marginRight="0";var l=c.getBoundingClientRect().left;c.style.marginRight=(l-Math.floor(l))+"px"}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);addEventListener("load",u);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(u);u()})()</script>
+<script>(function(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;var io=new IntersectionObserver(function(es){var v=[];es.forEach(function(e){var t=e.target;if(e.intersectionRatio>=.15&&!t.classList.contains("in"))v.push(t);else if(e.intersectionRatio===0&&e.boundingClientRect.top>0&&t.classList.contains("in")){t.style.transitionDelay="";t.classList.remove("in")}});v.sort(function(a,b){return a.compareDocumentPosition(b)&4?-1:1});v.forEach(function(t,i){t.style.transitionDelay=Math.min(i,5)*80+"ms";t.classList.add("in");setTimeout(function(){t.style.transitionDelay=""},1600)})},{rootMargin:"0px 0px -6% 0px",threshold:[0,.15]});[].forEach.call(document.querySelectorAll(".sec:not(.res)>.lab,.scale>div,.brands,.how>div,.rec>div,.cta,.pt,.ct a"),function(e){e.classList.add("rv");io.observe(e)})})()</script>
 <footer class="ft"><span>© 2026 Alexey Popkov</span></footer>
 </section>
 <script>(function(){var rows=[].slice.call(document.querySelectorAll(".rw"));var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
