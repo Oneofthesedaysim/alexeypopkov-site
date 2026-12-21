@@ -18,7 +18,7 @@
 html,body{background:var(--paper);color:var(--ink)}
 body{min-height:100svh;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
 .page{min-height:100svh;padding:var(--mx) var(--px);display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;grid-template-rows:auto 1fr auto auto;align-content:stretch}
-.mono{font-family:"Geist Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.mono{font-family:"Geist Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
 .pos{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--ink3)}.pos .rt{display:flex;align-items:center;gap:24px}.pos .lng[hidden]{display:none}.pos .dom{display:flex;align-items:center;gap:12px;color:var(--ink)}
 .pos i{width:12px;height:12px;background:var(--red);display:block;flex:none}
 h1{grid-column:1/-1;grid-row:3;font:450 clamp(64px,13.2vw,190px)/.9 "Inter Tight",sans-serif;letter-spacing:-.045em;margin-left:-.05em;padding-bottom:clamp(40px,7vw,96px)}
@@ -31,7 +31,7 @@ h1{grid-column:1/-1;grid-row:3;font:450 clamp(64px,13.2vw,190px)/.9 "Inter Tight
 
 .s2{--u:8px;--was:#c9c7c2;--now:#D6001C;padding:0 var(--px) calc(var(--u)*8);display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
 .sec{grid-column:1/-1;display:grid;grid-template-columns:subgrid;border-top:1px solid var(--ink);padding-top:calc(var(--u)*3);margin-top:calc(var(--u)*14)}
-.lab{grid-column:1/4;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.lab{grid-column:1/4;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
 .lab small{display:flex;align-items:center;gap:8px;margin-top:calc(var(--u)*2);font:inherit;color:var(--ink3)}
 .lab small i{width:12px;height:12px;display:block;flex:none;background:var(--was)}
 .lab small i.n{background:var(--now)}
@@ -51,7 +51,7 @@ h1{grid-column:1/-1;grid-row:3;font:450 clamp(64px,13.2vw,190px)/.9 "Inter Tight
 .sq.b b.n{background:var(--now)}
 .cap{font:400 clamp(16px,1.35vw,19px)/1.4 Inter,sans-serif;color:var(--ink);padding-top:calc(var(--u)*1.5)}
 .how div,.ct a{border-top:1px solid var(--rule);padding-top:calc(var(--u)*2)}
-.how b,.ct a span{display:block;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-bottom:calc(var(--u)*2)}
+.how b,.ct a span{display:block;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:calc(var(--u)*2)}
 .how p{font:450 clamp(20px,1.9vw,26px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.015em;text-wrap:pretty}
 .ct a{color:var(--ink);text-decoration:none;font:450 clamp(18px,1.7vw,24px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.015em;overflow-wrap:anywhere}
 
@@ -60,12 +60,12 @@ h1{grid-column:1/-1;grid-row:3;font:450 clamp(64px,13.2vw,190px)/.9 "Inter Tight
 .body{display:block}.row{display:block;padding:calc(var(--u)*3) 0}.row:first-child{padding-top:0}.num{font-size:clamp(56px,18vw,84px)}.sq{padding-top:calc(var(--u)*2)}.cap{padding-top:calc(var(--u)*2)}
 .how,.ct{display:block}.how div,.ct a{display:block;margin-bottom:calc(var(--u)*3)}}
 
-.res .key{display:flex;gap:24px;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-bottom:calc(var(--u)*3)}
+.res .key{display:flex;gap:24px;font:500 12px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:calc(var(--u)*3)}
 .res .key span{display:flex;align-items:center;gap:8px}.res .key i{width:12px;height:12px;display:block;background:var(--ink)}.res .key i.n{background:var(--red)}
 .rw{grid-column:4/13;display:grid;grid-template-columns:subgrid;align-items:end;border-top:1px solid var(--rule);padding:calc(var(--u)*2.5) 0 calc(var(--u)*3)}
 .rw .t{grid-column:1/4}
 .rw .ln{grid-column:4/10}
-.tg{font:500 11px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-bottom:10px}
+.tg{font:500 11px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:10px}
 .rw .num{font:450 clamp(44px,5.4vw,80px)/.9 "Inter Tight",sans-serif;letter-spacing:-.045em;margin-left:-.04em}
 .rw .cap{padding-top:12px;font:400 17px/1.4 Inter,sans-serif;max-width:none;text-wrap:balance}
 .scale{grid-column:4/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
@@ -90,7 +90,7 @@ h1 .role{grid-column:7/13;grid-row:1;position:relative;top:calc(-.5459*var(--F) 
 @media(max-width:900px){.cta{font-size:clamp(24px,6.6vw,32px)}.pos .rt{width:100%}}
 .pt{grid-column:11/13;grid-row:1;align-self:start;margin-bottom:calc(var(--u)*5);aspect-ratio:1;position:relative;overflow:hidden;background:#E6E5E1}
 .pt img{display:block;width:100%;height:100%;object-fit:cover;filter:none}
-.pt.empty span{position:absolute;left:12px;bottom:12px;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.pt.empty span{position:absolute;left:12px;bottom:12px;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
 .ct{grid-row:2}
 @media(max-width:900px){.pt{width:160px;margin-bottom:calc(var(--u)*3)}.cta{margin-top:0}}
 .how p{text-wrap:pretty}
@@ -99,13 +99,13 @@ h1 .role{grid-column:7/13;grid-row:1;position:relative;top:calc(-.5459*var(--F) 
 /* 3. section titles */
 .lab{font:500 20px/1.2 "Inter Tight",sans-serif;letter-spacing:-.01em;text-transform:none;color:var(--ink)}
 /* 6. service labels */
-.pos,.pos .dom,.tg,.res .key,.how b,.ct a span{font:500 10.5px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.pos,.pos .dom,.tg,.res .key,.how b,.ct a span{font:500 10.5px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
 .pos,.pos .rt,.tg,.res .key,.how b,.ct a span{color:var(--mute)}
 .pos .dom{color:var(--ink)}
 .res .key i{width:8px;height:8px}
 .pos .dom i{width:12px;height:12px}
 /* 5a body text */
-.how p,.cta{font:450 20px/1.3 "Inter Tight",sans-serif;letter-spacing:-.01em}
+.how p,.cta{font:450 20px/1.3 "Inter Tight",sans-serif;letter-spacing:0}
 /* 5b figure captions */
 .rw .cap,.scale .cap{font:400 14px/1.4 Inter,sans-serif;color:#555;white-space:nowrap}
 @media(max-width:900px){.rw .cap,.scale .cap{white-space:normal}.cta{font-size:20px}}
@@ -119,10 +119,10 @@ h1 .role{grid-column:7/13;grid-row:1;position:relative;top:calc(-.5459*var(--F) 
 .credo{line-height:1.2;max-width:24em;padding-right:0}.cta{line-height:1.2}
 h1{--f:28px}
 @media(max-width:900px){.credo{padding-right:0}.credo,.cta{font-size:28px}.rw .num{font-size:56px}h1{--f:20px}h1 .role{font-size:20px}}
-.brands{grid-column:4/13;list-style:none;padding:0;display:grid;grid-auto-flow:column;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(var(--r3),auto);column-gap:24px;font:450 20px/1.6 "Inter Tight",sans-serif;letter-spacing:-.01em;color:var(--ink)}
+.brands{grid-column:4/13;list-style:none;padding:0;display:grid;grid-auto-flow:column;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(var(--r3),auto);column-gap:24px;font:450 20px/1.6 "Inter Tight",sans-serif;letter-spacing:.01em;color:var(--ink)}
 .brands li{white-space:nowrap}
 @media(max-width:900px){.brands{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(var(--r2),auto)}}
-.ib{grid-column:4/13}.ib .sub{display:block;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#7d7d79;margin:0 0 calc(var(--u)*2)}.ib .sub+ul{margin-bottom:calc(var(--u)*5)}.ib .brands{grid-column:auto}
+.ib{grid-column:4/13}.ib .sub{display:block;font:500 11px/1 "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7d7d79;margin:0 0 calc(var(--u)*2)}.ib .sub+ul{margin-bottom:calc(var(--u)*5)}.ib .brands{grid-column:auto}
 /* type system (type-system.md): levels as variables */
 :root{--t-result:400 56px/1 "Inter Tight",sans-serif;--t-scale:400 40px/1 "Inter Tight",sans-serif;--t-section:500 28px/1.15 "Inter Tight",sans-serif;--t-lead:400 28px/1.2 "Inter Tight",sans-serif;--t-body:450 20px/1.3 "Inter Tight",sans-serif;--t-caption:400 14px/1.4 "Inter",sans-serif;--t-label:500 11px/1 "Geist Mono",monospace}
 .lab{font:var(--t-section);letter-spacing:-.015em}
@@ -130,8 +130,8 @@ h1{--f:28px}
 .credo,.cta+x,h1 .role{font:var(--t-lead)}
 .rw .num{font:var(--t-result)}.scale .num{font:var(--t-scale)}
 .rw .cap,.scale .cap{font:var(--t-caption)}
-.tg,.how b,.ct a span,.res .key,.ib .sub,.pos,.pos .dom{font:var(--t-label);letter-spacing:.08em;text-transform:uppercase}
-.brands{line-height:1.6}.credo{line-height:1.2}.rw .num,.scale .num{letter-spacing:-.02em}
+.tg,.how b,.ct a span,.res .key,.ib .sub,.pos,.pos .dom{font:var(--t-label);letter-spacing:.1em;text-transform:uppercase}
+.brands{line-height:1.6;letter-spacing:.02em}.how p,.cta,.ct a{letter-spacing:.01em}.credo{line-height:1.2}.rw .num,.scale .num{letter-spacing:-.02em}
 @media(max-width:900px){:root{--t-section:500 24px/1.15 "Inter Tight",sans-serif}.rw .num{font-size:56px}}
 /* rule: thick line starts a section; thin line starts each content unit inside it */
 .scale>div{border-top:1px solid var(--rule);padding-top:calc(var(--u)*2)}
@@ -143,7 +143,7 @@ a{color:inherit;text-decoration:none}.ct a{transition:color .2s ease}
 .ct a:focus-visible{outline:none;color:var(--red)}.ct a:active{color:var(--red)}
 .scale .cap{white-space:normal;min-height:2.8em;text-wrap:pretty;padding-right:12px}
 @media(max-width:900px){h1{display:flex;flex-direction:column;align-items:flex-start}h1 .role{order:3;margin:18px 0 0;top:0;font:var(--t-lead)}}
-.ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:calc(var(--u)*3) 0 calc(var(--u)*5);margin-top:calc(var(--u)*14);font:var(--t-label);letter-spacing:.08em;text-transform:uppercase;color:#7d7d79}
+.ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:calc(var(--u)*3) 0 calc(var(--u)*5);margin-top:calc(var(--u)*14);font:var(--t-label);letter-spacing:.1em;text-transform:uppercase;color:#7d7d79}
 @media(max-width:900px){.ft{margin-top:calc(var(--u)*9);flex-direction:column;gap:8px}}
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 #contact{scroll-margin-top:24px}
@@ -163,76 +163,78 @@ html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-be
 @media(min-width:395px) and (max-width:474.98px){.credo{min-height:calc(6lh + 21px)}}
 @media(min-width:475px) and (max-width:574.98px){.credo{min-height:calc(5lh + 21px)}}
 @media(min-width:575px){.credo{min-height:calc(4lh + 21px)}}
-@media(max-width:529.98px){.scale>div:nth-child(1) .cap{min-height:calc(2lh + 16px)}}
-@media(min-width:530px) and (max-width:900.98px){.scale>div:nth-child(1) .cap{min-height:calc(1lh + 16px)}}
-@media(min-width:901px) and (max-width:1249.98px){.scale>div:nth-child(1) .cap{min-height:calc(3lh + 12px)}}
-@media(min-width:1250px){.scale>div:nth-child(1) .cap{min-height:calc(2lh + 12px)}}
-@media(max-width:429.98px){.scale>div:nth-child(2) .cap{min-height:calc(2lh + 16px)}}
-@media(min-width:430px) and (max-width:900.98px){.scale>div:nth-child(2) .cap{min-height:calc(1lh + 16px)}}
-@media(min-width:901px) and (max-width:1014.98px){.scale>div:nth-child(2) .cap{min-height:calc(3lh + 12px)}}
-@media(min-width:1015px){.scale>div:nth-child(2) .cap{min-height:calc(2lh + 12px)}}
-@media(max-width:419.98px){.scale>div:nth-child(3) .cap{min-height:calc(3lh + 16px)}}
-@media(min-width:420px) and (max-width:719.98px){.scale>div:nth-child(3) .cap{min-height:calc(2lh + 16px)}}
-@media(min-width:720px) and (max-width:900.98px){.scale>div:nth-child(3) .cap{min-height:calc(1lh + 16px)}}
-@media(min-width:901px) and (max-width:974.98px){.scale>div:nth-child(3) .cap{min-height:calc(5lh + 12px)}}
-@media(min-width:975px) and (max-width:1319.98px){.scale>div:nth-child(3) .cap{min-height:calc(4lh + 12px)}}
-@media(min-width:1320px){.scale>div:nth-child(3) .cap{min-height:calc(3lh + 12px)}}
-@media(max-width:399.98px){.how>div:nth-child(1) p{min-height:calc(5lh)}}
-@media(min-width:400px) and (max-width:519.98px){.how>div:nth-child(1) p{min-height:calc(4lh)}}
-@media(min-width:520px) and (max-width:719.98px){.how>div:nth-child(1) p{min-height:calc(3lh)}}
-@media(min-width:720px) and (max-width:900.98px){.how>div:nth-child(1) p{min-height:calc(2lh)}}
-@media(min-width:901px) and (max-width:934.98px){.how>div:nth-child(1) p{min-height:calc(9lh)}}
-@media(min-width:935px) and (max-width:1119.98px){.how>div:nth-child(1) p{min-height:calc(8lh)}}
-@media(min-width:1120px) and (max-width:1149.98px){.how>div:nth-child(1) p{min-height:calc(7lh)}}
-@media(min-width:1150px) and (max-width:1299.98px){.how>div:nth-child(1) p{min-height:calc(6lh)}}
-@media(min-width:1300px){.how>div:nth-child(1) p{min-height:calc(5lh)}}
-@media(max-width:399.98px){.how>div:nth-child(2) p{min-height:calc(7lh)}}
-@media(min-width:400px) and (max-width:484.98px){.how>div:nth-child(2) p{min-height:calc(6lh)}}
-@media(min-width:485px) and (max-width:569.98px){.how>div:nth-child(2) p{min-height:calc(5lh)}}
-@media(min-width:570px) and (max-width:744.98px){.how>div:nth-child(2) p{min-height:calc(4lh)}}
-@media(min-width:745px) and (max-width:900.98px){.how>div:nth-child(2) p{min-height:calc(3lh)}}
-@media(min-width:901px) and (max-width:999.98px){.how>div:nth-child(2) p{min-height:calc(13lh)}}
-@media(min-width:1000px) and (max-width:1069.98px){.how>div:nth-child(2) p{min-height:calc(12lh)}}
-@media(min-width:1070px) and (max-width:1094.98px){.how>div:nth-child(2) p{min-height:calc(11lh)}}
-@media(min-width:1095px) and (max-width:1159.98px){.how>div:nth-child(2) p{min-height:calc(10lh)}}
-@media(min-width:1160px) and (max-width:1329.98px){.how>div:nth-child(2) p{min-height:calc(9lh)}}
-@media(min-width:1330px) and (max-width:1439.98px){.how>div:nth-child(2) p{min-height:calc(8lh)}}
-@media(min-width:1440px){.how>div:nth-child(2) p{min-height:calc(7lh)}}
-@media(max-width:439.98px){.how>div:nth-child(3) p{min-height:calc(5lh)}}
-@media(min-width:440px) and (max-width:529.98px){.how>div:nth-child(3) p{min-height:calc(4lh)}}
-@media(min-width:530px) and (max-width:799.98px){.how>div:nth-child(3) p{min-height:calc(3lh)}}
-@media(min-width:800px) and (max-width:900.98px){.how>div:nth-child(3) p{min-height:calc(2lh)}}
-@media(min-width:901px) and (max-width:924.98px){.how>div:nth-child(3) p{min-height:calc(10lh)}}
-@media(min-width:925px) and (max-width:994.98px){.how>div:nth-child(3) p{min-height:calc(9lh)}}
-@media(min-width:995px) and (max-width:1054.98px){.how>div:nth-child(3) p{min-height:calc(8lh)}}
-@media(min-width:1055px) and (max-width:1239.98px){.how>div:nth-child(3) p{min-height:calc(7lh)}}
-@media(min-width:1240px) and (max-width:1429.98px){.how>div:nth-child(3) p{min-height:calc(6lh)}}
-@media(min-width:1430px){.how>div:nth-child(3) p{min-height:calc(5lh)}}
-@media(max-width:364.98px){.cta{min-height:calc(9lh)}}
-@media(min-width:365px) and (max-width:409.98px){.cta{min-height:calc(8lh)}}
-@media(min-width:410px) and (max-width:489.98px){.cta{min-height:calc(7lh)}}
-@media(min-width:490px) and (max-width:509.98px){.cta{min-height:calc(6lh)}}
-@media(min-width:510px) and (max-width:900.98px){.cta{min-height:calc(5lh)}}
-@media(min-width:901px) and (max-width:999.98px){.cta{min-height:calc(7lh)}}
-@media(min-width:1000px) and (max-width:1044.98px){.cta{min-height:calc(6lh)}}
-@media(min-width:1045px) and (max-width:1064.98px){.cta{min-height:calc(5lh)}}
-@media(min-width:1065px) and (max-width:1239.98px){.cta{min-height:calc(6lh)}}
+@media(max-width:544.98px){.scale>div:nth-child(1) .cap{min-height:calc(2lh + 16px)}}
+@media(min-width:545px) and (max-width:900.98px){.scale>div:nth-child(1) .cap{min-height:calc(1lh + 16px)}}
+@media(min-width:901px) and (max-width:1269.98px){.scale>div:nth-child(1) .cap{min-height:calc(3lh + 12px)}}
+@media(min-width:1270px){.scale>div:nth-child(1) .cap{min-height:calc(2lh + 12px)}}
+@media(max-width:439.98px){.scale>div:nth-child(2) .cap{min-height:calc(2lh + 16px)}}
+@media(min-width:440px) and (max-width:900.98px){.scale>div:nth-child(2) .cap{min-height:calc(1lh + 16px)}}
+@media(min-width:901px) and (max-width:1034.98px){.scale>div:nth-child(2) .cap{min-height:calc(3lh + 12px)}}
+@media(min-width:1035px){.scale>div:nth-child(2) .cap{min-height:calc(2lh + 12px)}}
+@media(max-width:429.98px){.scale>div:nth-child(3) .cap{min-height:calc(3lh + 16px)}}
+@media(min-width:430px) and (max-width:734.98px){.scale>div:nth-child(3) .cap{min-height:calc(2lh + 16px)}}
+@media(min-width:735px) and (max-width:900.98px){.scale>div:nth-child(3) .cap{min-height:calc(1lh + 16px)}}
+@media(min-width:901px) and (max-width:994.98px){.scale>div:nth-child(3) .cap{min-height:calc(5lh + 12px)}}
+@media(min-width:995px) and (max-width:1349.98px){.scale>div:nth-child(3) .cap{min-height:calc(4lh + 12px)}}
+@media(min-width:1350px){.scale>div:nth-child(3) .cap{min-height:calc(3lh + 12px)}}
+@media(max-width:404.98px){.how>div:nth-child(1) p{min-height:calc(5lh)}}
+@media(min-width:405px) and (max-width:529.98px){.how>div:nth-child(1) p{min-height:calc(4lh)}}
+@media(min-width:530px) and (max-width:734.98px){.how>div:nth-child(1) p{min-height:calc(3lh)}}
+@media(min-width:735px) and (max-width:900.98px){.how>div:nth-child(1) p{min-height:calc(2lh)}}
+@media(min-width:901px) and (max-width:954.98px){.how>div:nth-child(1) p{min-height:calc(9lh)}}
+@media(min-width:955px) and (max-width:1139.98px){.how>div:nth-child(1) p{min-height:calc(8lh)}}
+@media(min-width:1140px) and (max-width:1169.98px){.how>div:nth-child(1) p{min-height:calc(7lh)}}
+@media(min-width:1170px) and (max-width:1359.98px){.how>div:nth-child(1) p{min-height:calc(6lh)}}
+@media(min-width:1360px){.how>div:nth-child(1) p{min-height:calc(5lh)}}
+@media(max-width:409.98px){.how>div:nth-child(2) p{min-height:calc(7lh)}}
+@media(min-width:410px) and (max-width:494.98px){.how>div:nth-child(2) p{min-height:calc(6lh)}}
+@media(min-width:495px) and (max-width:584.98px){.how>div:nth-child(2) p{min-height:calc(5lh)}}
+@media(min-width:585px) and (max-width:754.98px){.how>div:nth-child(2) p{min-height:calc(4lh)}}
+@media(min-width:755px) and (max-width:900.98px){.how>div:nth-child(2) p{min-height:calc(3lh)}}
+@media(min-width:901px) and (max-width:909.98px){.how>div:nth-child(2) p{min-height:calc(15lh)}}
+@media(min-width:910px) and (max-width:914.98px){.how>div:nth-child(2) p{min-height:calc(14lh)}}
+@media(min-width:915px) and (max-width:1019.98px){.how>div:nth-child(2) p{min-height:calc(13lh)}}
+@media(min-width:1020px) and (max-width:1089.98px){.how>div:nth-child(2) p{min-height:calc(12lh)}}
+@media(min-width:1090px) and (max-width:1119.98px){.how>div:nth-child(2) p{min-height:calc(11lh)}}
+@media(min-width:1120px) and (max-width:1179.98px){.how>div:nth-child(2) p{min-height:calc(10lh)}}
+@media(min-width:1180px) and (max-width:1349.98px){.how>div:nth-child(2) p{min-height:calc(9lh)}}
+@media(min-width:1350px) and (max-width:1469.98px){.how>div:nth-child(2) p{min-height:calc(8lh)}}
+@media(min-width:1470px){.how>div:nth-child(2) p{min-height:calc(7lh)}}
+@media(max-width:449.98px){.how>div:nth-child(3) p{min-height:calc(5lh)}}
+@media(min-width:450px) and (max-width:539.98px){.how>div:nth-child(3) p{min-height:calc(4lh)}}
+@media(min-width:540px) and (max-width:814.98px){.how>div:nth-child(3) p{min-height:calc(3lh)}}
+@media(min-width:815px) and (max-width:900.98px){.how>div:nth-child(3) p{min-height:calc(2lh)}}
+@media(min-width:901px) and (max-width:914.98px){.how>div:nth-child(3) p{min-height:calc(11lh)}}
+@media(min-width:915px) and (max-width:944.98px){.how>div:nth-child(3) p{min-height:calc(10lh)}}
+@media(min-width:945px) and (max-width:1014.98px){.how>div:nth-child(3) p{min-height:calc(9lh)}}
+@media(min-width:1015px) and (max-width:1079.98px){.how>div:nth-child(3) p{min-height:calc(8lh)}}
+@media(min-width:1080px) and (max-width:1259.98px){.how>div:nth-child(3) p{min-height:calc(7lh)}}
+@media(min-width:1260px) and (max-width:1459.98px){.how>div:nth-child(3) p{min-height:calc(6lh)}}
+@media(min-width:1460px){.how>div:nth-child(3) p{min-height:calc(5lh)}}
+@media(max-width:369.98px){.cta{min-height:calc(9lh)}}
+@media(min-width:370px) and (max-width:414.98px){.cta{min-height:calc(8lh)}}
+@media(min-width:415px) and (max-width:494.98px){.cta{min-height:calc(7lh)}}
+@media(min-width:495px) and (max-width:519.98px){.cta{min-height:calc(6lh)}}
+@media(min-width:520px) and (max-width:900.98px){.cta{min-height:calc(5lh)}}
+@media(min-width:901px) and (max-width:1014.98px){.cta{min-height:calc(7lh)}}
+@media(min-width:1015px) and (max-width:1239.98px){.cta{min-height:calc(6lh)}}
 @media(min-width:1240px) and (max-width:1409.98px){.cta{min-height:calc(7lh)}}
 @media(min-width:1410px){.cta{min-height:calc(8lh)}}
 @media(min-width:0px){.res>.rw:nth-child(3) .cap{min-height:calc(1lh + 12px)}}
 @media(min-width:0px){.res>.rw:nth-child(4) .cap{min-height:calc(1lh + 12px)}}
-@media(max-width:529.98px){.res>.rw:nth-child(5) .cap{min-height:calc(2lh + 12px)}}
-@media(min-width:530px){.res>.rw:nth-child(5) .cap{min-height:calc(1lh + 12px)}}
+@media(max-width:544.98px){.res>.rw:nth-child(5) .cap{min-height:calc(2lh + 12px)}}
+@media(min-width:545px){.res>.rw:nth-child(5) .cap{min-height:calc(1lh + 12px)}}
 @media(min-width:0px){.res>.rw:nth-child(6) .cap{min-height:calc(1lh + 12px)}}
-@media(max-width:389.98px){.res>.rw:nth-child(7) .cap{min-height:calc(2lh + 12px)}}
-@media(min-width:390px){.res>.rw:nth-child(7) .cap{min-height:calc(1lh + 12px)}}
-@media(max-width:384.98px){.res>.rw:nth-child(8) .cap{min-height:calc(3lh + 12px)}}
-@media(min-width:385px) and (max-width:654.98px){.res>.rw:nth-child(8) .cap{min-height:calc(2lh + 12px)}}
-@media(min-width:655px){.res>.rw:nth-child(8) .cap{min-height:calc(1lh + 12px)}}
+@media(max-width:399.98px){.res>.rw:nth-child(7) .cap{min-height:calc(2lh + 12px)}}
+@media(min-width:400px){.res>.rw:nth-child(7) .cap{min-height:calc(1lh + 12px)}}
+@media(max-width:389.98px){.res>.rw:nth-child(8) .cap{min-height:calc(3lh + 12px)}}
+@media(min-width:390px) and (max-width:674.98px){.res>.rw:nth-child(8) .cap{min-height:calc(2lh + 12px)}}
+@media(min-width:675px){.res>.rw:nth-child(8) .cap{min-height:calc(1lh + 12px)}}
 h1{--f:20px}h1 .role{font:500 20px/1 "Inter Tight",sans-serif;letter-spacing:-.01em;color:var(--ink)}@media(min-width:901px){h1 .role{margin-left:clamp(24px,2.2vw,36px)}}@media(max-width:900px){h1 .role{font:500 20px/1.2 "Inter Tight",sans-serif}}
 @view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+/*tracking table (type-system.md 5)*/h1{letter-spacing:-.03em}h1 .role{letter-spacing:0}.credo,.lab{letter-spacing:-.01em}.rw .num,.scale .num{letter-spacing:-.02em}.rw .cap,.scale .cap{letter-spacing:.015em}.how p,.ct a,.cta{letter-spacing:.01em}.brands{letter-spacing:.02em}
 @font-face{font-family:"Inter Tight";font-weight:100 900;src:url(/fonts/InterTight-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}@font-face{font-family:Inter;font-weight:400;src:url(/fonts/Inter-400-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}@font-face{font-family:"Geist Mono";font-weight:500;src:url(/fonts/GeistMono-500-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
-h1{letter-spacing:-.02em;font-kerning:normal}.credo,.cta,.how p,.ct a,.brands,.lab,.rw .cap,.scale .cap{letter-spacing:0;font-kerning:normal}.rw .num,.scale .num{letter-spacing:0}.ft{letter-spacing:.08em}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+h1{letter-spacing:-.02em;font-kerning:normal}.credo,.lab{letter-spacing:0;font-kerning:normal}.cta,.how p,.ct a,.rw .cap,.scale .cap,.brands{font-kerning:normal}.ft{letter-spacing:.1em}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <!-- auto language detection: switched on at deploy --><script defer src="https://cloud.umami.is/script.js" data-website-id="d879dfbc-d433-439b-9960-69f860520cb7"></script><script>addEventListener("load",function(){var c=document.getElementById("contact");if(!c||!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){o.disconnect();if(window.umami)umami.track("contact-view")}},{threshold:.5});o.observe(c)})</script></head><body><main class="page">
 <div class="pos mono"><a class="dom" href="/ru/"><i></i>alexeypopkov.com</a><span class="rt"><a class="go" href="#contact" data-umami-event="contact-jump">Контакты <span aria-hidden="true">↓</span></a><span class="lng"><a href="/" hreflang="en" lang="en" aria-label="English version" data-lang="en">EN</a><span class="sep" aria-hidden="true">·</span><span class="on" aria-current="true" lang="ru">RU</span></span></span></div>
 <h1><span class="n1">Алексей</span> <span class="role">Global CMO</span><span class="n2">Попков</span></h1>
@@ -240,9 +242,9 @@ h1{letter-spacing:-.02em;font-kerning:normal}.credo,.cta,.how p,.ct a,.brands,.l
 
 </main>
 <section class="s2" aria-label="Results, approach and contacts">
-<div class="sec res"><div class="lab">Результаты</div><div class="key"><span><i></i>Было</span><span><i class="n"></i>Стало</span></div><div class="rw"><div class="t"><p class="tg">Выручка</p><div class="num">+60%</div></div><div class="ln"><div class="sqs" data-bl="25" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост GMV компании за год</p></div></div><div class="rw"><div class="t"><p class="tg">Вклад маркетинга</p><div class="num">×6</div></div><div class="ln"><div class="sqs" data-bl="7" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост GMV, который приносит маркетинг</p></div></div><div class="rw"><div class="t"><p class="tg">Привлечение</p><div class="num">+47%</div></div><div class="ln"><div class="sqs" data-bl="27" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост платящих клиентов за 3 месяца; конверсия в первую оплату ×1,5</p></div></div><div class="rw"><div class="t"><p class="tg">Удержание</p><div class="num">×20</div></div><div class="ln"><div class="sqs" data-bl="2" aria-hidden="true"><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост GMV от email-рассылок и CRM-цепочек</p></div></div><div class="rw"><div class="t"><p class="tg">Эффективность</p><div class="num">×3</div></div><div class="ln"><div class="sqs" data-bl="13" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост ROAS; ROMI ключевых акций — свыше 400%</p></div></div><div class="rw"><div class="t"><p class="tg">Производительность</p><div class="num">×18</div></div><div class="ln"><div class="sqs" data-bl="2" aria-hidden="true"><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Акций в месяц стало в 18 раз больше без расширения команды благодаря ИИ-агентам</p></div></div></div>
+<div class="sec res"><div class="lab">Результаты</div><div class="key"><span><i></i>Было</span><span><i class="n"></i>Стало</span></div><div class="rw"><div class="t"><p class="tg">Выручка</p><div class="num">+60%</div></div><div class="ln"><div class="sqs" data-bl="25" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост GMV компании за год</p></div></div><div class="rw"><div class="t"><p class="tg">Вклад маркетинга</p><div class="num">×6</div></div><div class="ln"><div class="sqs" data-bl="7" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Доля маркетинга в GMV компании</p></div></div><div class="rw"><div class="t"><p class="tg">Привлечение</p><div class="num">+47%</div></div><div class="ln"><div class="sqs" data-bl="27" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост платящих клиентов за 3 месяца; конверсия в первую оплату ×1,5</p></div></div><div class="rw"><div class="t"><p class="tg">Удержание</p><div class="num">×20</div></div><div class="ln"><div class="sqs" data-bl="2" aria-hidden="true"><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост GMV от email-рассылок и CRM-цепочек</p></div></div><div class="rw"><div class="t"><p class="tg">Эффективность</p><div class="num">×3</div></div><div class="ln"><div class="sqs" data-bl="13" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Рост ROAS; ROMI ключевых акций — свыше 400%</p></div></div><div class="rw"><div class="t"><p class="tg">Производительность</p><div class="num">×18</div></div><div class="ln"><div class="sqs" data-bl="2" aria-hidden="true"><i></i><i></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i></div><p class="cap">Акций в месяц стало в 18 раз больше без расширения команды благодаря ИИ-агентам</p></div></div></div>
 <div class="sec"><div class="lab">Масштаб</div><div class="scale"><div><div class="num">5M+</div><p class="cap">Ежемесячная аудитория платформы, маркетинг которой я выстроил</p></div><div><div class="num">$2,5M</div><p class="cap">Годовой маркетинговый бюджет, которым я управлял</p></div><div><div class="num">150+</div><p class="cap">Специалистов под моим руководством: перформанс, аналитика, бренд, контент, PR и дизайн</p></div></div></div>
-<div class="sec"><div class="lab">Отрасли</div><ul class="brands ind" style="--r3:3;--r2:4"><li class="c3 c2">Финтех</li><li>E-commerce</li><li>Логистика</li><li class="c3">HR</li><li class="c2">Венчур-билдинг</li><li>Нефтегаз</li><li class="c3">Энергетика</li><li>HoReCa</li></ul></div>
+<div class="sec"><div class="lab">Отрасли</div><ul class="brands ind" style="--r3:3;--r2:4"><li class="c3 c2">Финтех</li><li>E-commerce</li><li>Логистика</li><li class="c3">HR</li><li class="c2">Venture building</li><li>Нефтегаз</li><li class="c3">Энергетика</li><li>HoReCa</li></ul></div>
 <div class="sec"><div class="lab">Бренды</div><ul class="brands" style="--r3:8;--r2:11"><li class="c3 c2">ABB</li><li>Авито</li><li>Bacardi</li><li>Baker Hughes</li><li>Caterpillar</li><li>СДЭК</li><li>DHL</li><li>General Electric</li><li class="c3">Hitachi</li><li>Leroy Merlin</li><li>Магнит</li><li class="c2">MWM</li><li>Ozon</li><li>P&amp;G</li><li>Pay Digital</li><li>Rolls-Royce</li><li class="c3">Samsung</li><li>Siemens</li><li>Wildberries</li><li>X5</li><li>Xsolla</li><li>Яндекс</li></ul></div>
 <div class="sec"><div class="lab">Подход</div><div class="how"><div><b>Стратегия</b><p>Начинаю с анализа каналов, юнит-экономики и P&amp;L. На основе выводов составляю маркетинговый план с целями по выручке, прибыли и ROMI.</p></div><div><b>Команда</b><p>Собираю команду с нуля или усиливаю существующую, включая штатных специалистов и внешних подрядчиков, и ставлю каждой роли понятные KPI. Маркетинг работает в тесной связке с продажами и продуктом.</p></div><div><b>Отчётность</b><p>Руководство компании регулярно получает отчёты о выполнении плана по CAC, LTV, retention и ROMI и видит, как маркетинг приносит выручку и прибыль.</p></div></div></div></div></div>
 <div class="sec" id="contact"><div class="lab">Контакты</div><figure class="pt"><img src="/portrait.jpg" width="1200" height="1200" alt="Алексей Попков, Global CMO" loading="lazy"></figure><p class="cta">Открыт к предложениям о роли CMO, проектной работе и консалтингу по маркетинговой стратегии, построению маркетинговых команд и аудиту эффективности. Буду рад обсудить вашу задачу. Связаться со мной можно по почте или в Telegram.</p><div class="ct"><a href="mailto:hello@alexeypopkov.com" data-umami-event="contact-email"><span>Почта</span>hello@alexeypopkov.com</a><a href="https://www.linkedin.com/in/alexey-popkov-904157b2/" rel="me" data-umami-event="contact-linkedin"><span>LinkedIn</span>Алексей Попков ↗</a><a href="https://t.me/pop_kov" rel="me" data-umami-event="contact-telegram"><span>Telegram</span>@pop_kov</a></div></div>
