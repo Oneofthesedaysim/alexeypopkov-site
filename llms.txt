@@ -28,9 +28,9 @@ Fintech, E-commerce, Logistics, HR, Venture building, Oil and gas, Energy, HoReC
 ABB, Bacardi, CDEK, DHL, Eurasia Group, General Electric, Leroy Merlin, MWM, Ozon, P&G, Pay Digital, Rolls-Royce, Samsung, Siemens, Wildberries, X5, Xsolla, Yandex
 
 ## Approach
-- Strategy: I start with an analysis of channels, unit economics and the P&L, then use the findings to build a marketing plan with revenue, profit and ROMI targets.
-- Team: I build a team from scratch or strengthen the existing one, in-house specialists and external partners, and give every role clear KPIs. Marketing works hand in hand with sales and product.
-- Reporting: Leadership gets regular plan-versus-actual reports on CAC, LTV, retention and ROMI that show how marketing drives revenue and profit.
+- Strategy: The growth model is built on business goals and real data. I start with the business goals, break down channels, unit economics and the P&L, and set priorities: which products, markets and channels will deliver more revenue and profit on the same budget.
+- Team: The team turns strategy into metrics at every stage of the funnel. I build departments from scratch or strengthen existing ones, combining in-house specialists with external partners; every role has its own KPI tied to revenue by end-to-end analytics.
+- Result: Revenue is up, and it's clear how much of it came from marketing. Leadership sees it in the P&L: revenue and profit delivered by marketing and what the spend returned, with CAC, LTV and ROMI by channel.
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/alexey-popkov-904157b2/
