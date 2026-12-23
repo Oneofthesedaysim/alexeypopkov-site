@@ -28,9 +28,9 @@ Fintech, E-commerce, Logistics, HR, Venture building, Oil and gas, Energy, HoReC
 ABB, Bacardi, CDEK, DHL, Eurasia Group, General Electric, Leroy Merlin, MWM, Ozon, P&G, Pay Digital, Rolls-Royce, Samsung, Siemens, Wildberries, X5, Xsolla, Yandex
 
 ## Approach
-- Strategy: The growth model is built on business goals and data. I start with the business goals, break down channels, unit economics and the P&L, and set priorities: which products, markets and channels will deliver more revenue and profit on the same budget.
-- Team: The team turns strategy into metrics at every stage of the funnel. I build departments from scratch or strengthen existing ones, combining in-house specialists with external partners; every role has its own KPI tied to revenue by end-to-end analytics.
-- Result: Revenue grew, and marketing's share is clear. Leadership sees it in the P&L: how much revenue and profit marketing delivered, and at what return, with CAC, LTV and ROMI by channel.
+- Strategy: Understand where the business stands and what has to change for it to reach its goal It starts with a clear, objective view of the business: getting to know the product in depth, auditing the funnel and retention, and finding weak spots and room for growth. Goals are discussed with the owner or CEO. There are different ways to reach them: entering a new market, launching a product, or building on what already works. Each option is judged by the same criteria: unit economics, payback period and P&L impact. That shows where to place the bet. But even a solid forecast is still an assumption, so testing comes first and scaling follows.
+- Team: Identify the resources needed and bring them together as one team The existing team can be the starting point: sometimes it is enough to redefine roles, responsibilities and KPIs. Where skills are missing, new hires or external partners come on board. End-to-end analytics shows how each area of marketing affects CAC, retention and revenue. Processes are AI-native from the start, so productivity grows without adding unnecessary headcount.
+- Result: The business is growing, and the numbers show why New customers come in, while existing ones stay and spend more, as retention and LTV confirm. CAC and ROMI make it clear which decisions drove that growth and what they cost. What worked becomes the foundation for the next goal.
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/alexey-popkov-904157b2/
